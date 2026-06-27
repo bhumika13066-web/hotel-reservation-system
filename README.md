@@ -17,7 +17,7 @@ A comprehensive Java console application designed to search, book, and manage ho
 ## How To Run the Project
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/bhumika13066-web/hotel-reservation-system.git
    ```
 2. Open the project folder in your terminal or IDE.
 3. Compile the program:
